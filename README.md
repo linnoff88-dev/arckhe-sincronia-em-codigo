@@ -1,8 +1,8 @@
 ï»¿# sincronia-em-codigo ê¢â¬â RelêÂ³gio êÂºnico
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -22,7 +22,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 ```bash
 git clone https://github.com/linnoff88-dev/sincronia-em-codigo.git
-cd sincronia-em-codigo/exemplo
+cd arckhe-sincronia-em-codigo/exemplo
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check
 npx --yes hyperframes@0.9.37 render . -o renders/exemplo.mp4 --fps 30
@@ -59,6 +59,6 @@ LicenêÂ§a MIT. Fontes (OFL) com a licenêÂ§a em `exemplo/fontes/`.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

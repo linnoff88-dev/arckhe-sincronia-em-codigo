@@ -16,7 +16,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 ```bash
 git clone https://github.com/linnoff88-dev/sincronia-em-codigo.git
-cd sincronia-em-codigo/exemplo
+cd arckhe-sincronia-em-codigo/exemplo
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check
 npx --yes hyperframes@0.9.37 render . -o renders/exemplo.mp4 --fps 30
