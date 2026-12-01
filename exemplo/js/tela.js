@@ -22,7 +22,7 @@ function forma(x, y, r) {
 
 function quadro(t) {
   t = clamp(t, 0, DURACAO);
-  g.fillStyle = '#0c0c10'; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#0a0a14'; g.fillRect(0, 0, W, H);
   const acesas = new Map();
   for (const e of R.eventos) if (e.tipo === 'batida' && e.t <= t) acesas.set(e.casa, e);
   const pulsoFim = R.desde(t, 'fim') < Infinity ? Math.exp(-R.desde(t, 'fim') / 0.35) : 0;

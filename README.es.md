@@ -1,6 +1,6 @@
 # sincronia-em-codigo — Reloj único
 
-[![Reloj único](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Reloj único](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ En un video hecho con código, el problema más común es el desfase: el sonido 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/es/**
 
 ## Empezar
 
 ```bash
-git clone https://github.com/linnoff88-dev/sincronia-em-codigo.git
+git clone https://github.com/linnoff88-dev/arckhe-sincronia-em-codigo.git
 cd arckhe-sincronia-em-codigo/exemplo
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check

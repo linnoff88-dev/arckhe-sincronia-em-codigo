@@ -1,6 +1,6 @@
 # sincronia-em-codigo — One clock
 
-[![One clock](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![One clock](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ In video made with code, the most common problem is things getting out of sync: 
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/en/**
 
 ## Get started
 
 ```bash
-git clone https://github.com/linnoff88-dev/sincronia-em-codigo.git
+git clone https://github.com/linnoff88-dev/arckhe-sincronia-em-codigo.git
 cd arckhe-sincronia-em-codigo/exemplo
 node ferramentas/som.mjs
 npx --yes hyperframes@0.9.37 check

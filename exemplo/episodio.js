@@ -3,7 +3,7 @@
 export const EPISODIO = {
   "titulo": "100 batidas",
   "n": 100,
-  "cor": "#FACC15",
+  "cor": "#6C67BD",
   "forma": "quadrado",
   "semente": 2026111401
 };
