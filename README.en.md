@@ -1,6 +1,6 @@
 # sincronia-em-codigo — One clock
 
-[![One clock](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/en/)
+[![One clock](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/)](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -46,6 +46,6 @@ Bring it to another project: `node copiar-kit.mjs <pasta do projeto>`.
 | `exemplo/` | "100 beats" demo in HyperFrames |
 | `copiar-kit.mjs` | Copies the clock and sound to `<projeto>/kit/` |
 
-Applied example of the three ideas: [reel-asmr-cortes](https://github.com/linnoff88-dev/reel-asmr-cortes).
+Applied example of the three ideas: [reel-asmr-cortes](https://github.com/linnoff88-dev/arckhe-reel-asmr-cortes).
 
 MIT License. Fonts (OFL) with the license in `exemplo/fontes/`.

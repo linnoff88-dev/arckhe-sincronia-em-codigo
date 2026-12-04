@@ -46,6 +46,6 @@ Levar para outro projeto: `node copiar-kit.mjs <pasta do projeto>`.
 | `exemplo/` | Demo "100 batidas" em HyperFrames |
 | `copiar-kit.mjs` | Copia relógio e som para `<projeto>/kit/` |
 
-Exemplo aplicado das três ideias: [reel-asmr-cortes](https://github.com/linnoff88-dev/reel-asmr-cortes).
+Exemplo aplicado das três ideias: [reel-asmr-cortes](https://github.com/linnoff88-dev/arckhe-reel-asmr-cortes).
 
 Licença MIT. Fontes (OFL) com a licença em `exemplo/fontes/`.

@@ -1,6 +1,6 @@
 # sincronia-em-codigo — Reloj único
 
-[![Reloj único](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/es/)
+[![Reloj único](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/)](https://linnoff88-dev.github.io/arckhe-sincronia-em-codigo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -46,6 +46,6 @@ Llevarlo a otro proyecto: `node copiar-kit.mjs <pasta do projeto>`.
 | `exemplo/` | Demo "100 golpes" en HyperFrames |
 | `copiar-kit.mjs` | Copia el reloj y el sonido a `<projeto>/kit/` |
 
-Ejemplo aplicado de las tres ideas: [reel-asmr-cortes](https://github.com/linnoff88-dev/reel-asmr-cortes).
+Ejemplo aplicado de las tres ideas: [reel-asmr-cortes](https://github.com/linnoff88-dev/arckhe-reel-asmr-cortes).
 
 Licencia MIT. Fuentes (OFL) con la licencia en `exemplo/fontes/`.
